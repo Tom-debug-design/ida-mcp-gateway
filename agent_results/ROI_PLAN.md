@@ -1,7 +1,7 @@
 # ROI Plan — API resale
 
 Job ID: unknown  
-Generated: 2026-11-28T23:48:14Z
+Generated: 2026-11-29T03:58:06Z
 
 ## Input
 - Goal: Lag ROI-plan som kan gi inntekt raskt
