@@ -58198,3 +58198,14 @@
 2026-12-02 14:12:33,713 | WARNING | UNKNOWN -> FAILED_unknown_task moved to job-daily-20261202-010230.FAILED_unknown_task.20261202T141233Z.json
 2026-12-02 14:12:33,814 | INFO | Processed jobs this tick: 2
 2026-12-02 14:12:33,814 | INFO | === task_router tick end ===
+2026-12-03 16:34:42,729 | INFO | === task_router tick start ===
+2026-12-03 16:34:42,729 | INFO | OUTBOX=agent_outbox DONE=agent_outbox_done RESULTS=agent_results
+2026-12-03 16:34:42,729 | INFO | Picked job: job-autogen-20261202-160101.json task=ROI_SCAN
+2026-12-03T16:34:42Z [INFO] ROI_SCAN job_id=unknown start
+2026-12-03T16:34:42Z [INFO] ROI_SCAN job_id=unknown wrote agent_results/ROI_PLAN.md
+2026-12-03 16:34:42,732 | INFO | ROI_SCAN -> DONE moved to job-autogen-20261202-160101.DONE.20261203T163442Z.json
+2026-12-03 16:34:42,832 | INFO | Picked job: job-daily-20261203-060645.json task=UNKNOWN
+2026-12-03 16:34:42,832 | WARNING | Fallback wrote result: agent_results/UNKNOWN_TASK_job-daily-20261203-060645_20261203T163442Z.md
+2026-12-03 16:34:42,833 | WARNING | UNKNOWN -> FAILED_unknown_task moved to job-daily-20261203-060645.FAILED_unknown_task.20261203T163442Z.json
+2026-12-03 16:34:42,933 | INFO | Processed jobs this tick: 2
+2026-12-03 16:34:42,933 | INFO | === task_router tick end ===
