@@ -1,20 +1,17 @@
-# IDA Hypothesis Report (A3) — 2026-12-16 01:37 UTC
+# IDA Hypothesis Report (A3) — 2026-12-16 16:20 UTC
 
 ## Signals (counts)
 - agent_results: 91
-- agent_outbox: 0
+- agent_outbox: 1
 - ops_logs: 4
 
 ## Hypotheses
-- Runner produserer resultater, men outbox er tom: job-generator kan være treg eller stoppet.
 - Neste verdi-løft kommer fra web-innsikt: markeder + verktøy + gratis API-er.
 
 ## Next safe actions (no execution)
-- Sjekk at A1-generatoren fortsatt kjører på schedule.
 - Når A4 aktiveres: whitelist flere relevante domener + start med 1-2 kilder pr kategori.
 
 ## Risks / watch-outs
-- IDA blir 'reaktiv' i stedet for kontinuerlig.
 - For mye web for tidlig = støy; hold det til få kilder i starten.
 
 ## Recent files (for debugging)
@@ -30,6 +27,7 @@
 - agent_results/result-job-autogen-20260110-202918.json
 - agent_results/unknown.RESULT.json
 ### latest_outbox
+- agent_outbox/job-autogen-20261216-145620.json
 ### latest_logs
 - ops/logs/outbox_worker.log
 - ops/logs/outbox_worker.log
