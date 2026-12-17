@@ -58491,3 +58491,11 @@
 2026-12-17 13:44:02,238 | WARNING | UNKNOWN -> FAILED_unknown_task moved to job-daily-20261217-121655.FAILED_unknown_task.20261217T134402Z.json
 2026-12-17 13:44:02,339 | INFO | Processed jobs this tick: 2
 2026-12-17 13:44:02,339 | INFO | === task_router tick end ===
+2026-12-17 18:40:10,002 | INFO | === task_router tick start ===
+2026-12-17 18:40:10,002 | INFO | OUTBOX=agent_outbox DONE=agent_outbox_done RESULTS=agent_results
+2026-12-17 18:40:10,003 | INFO | Picked job: job-autogen-20261217-154429.json task=ROI_SCAN
+2026-12-17T18:40:10Z [INFO] ROI_SCAN job_id=unknown start
+2026-12-17T18:40:10Z [INFO] ROI_SCAN job_id=unknown wrote agent_results/ROI_PLAN.md
+2026-12-17 18:40:10,005 | INFO | ROI_SCAN -> DONE moved to job-autogen-20261217-154429.DONE.20261217T184010Z.json
+2026-12-17 18:40:10,105 | INFO | Processed jobs this tick: 1
+2026-12-17 18:40:10,106 | INFO | === task_router tick end ===
