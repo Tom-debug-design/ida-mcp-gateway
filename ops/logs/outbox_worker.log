@@ -58534,3 +58534,11 @@
 2026-12-18 13:46:15,208 | INFO | ROI_SCAN -> DONE moved to job-autogen-20261218-085312.DONE.20261218T134615Z.json
 2026-12-18 13:46:15,308 | INFO | Processed jobs this tick: 2
 2026-12-18 13:46:15,308 | INFO | === task_router tick end ===
+2026-12-18 18:24:19,153 | INFO | === task_router tick start ===
+2026-12-18 18:24:19,154 | INFO | OUTBOX=agent_outbox DONE=agent_outbox_done RESULTS=agent_results
+2026-12-18 18:24:19,154 | INFO | Picked job: job-autogen-20261218-153557.json task=ROI_SCAN
+2026-12-18T18:24:19Z [INFO] ROI_SCAN job_id=unknown start
+2026-12-18T18:24:19Z [INFO] ROI_SCAN job_id=unknown wrote agent_results/ROI_PLAN.md
+2026-12-18 18:24:19,156 | INFO | ROI_SCAN -> DONE moved to job-autogen-20261218-153557.DONE.20261218T182419Z.json
+2026-12-18 18:24:19,256 | INFO | Processed jobs this tick: 1
+2026-12-18 18:24:19,257 | INFO | === task_router tick end ===
