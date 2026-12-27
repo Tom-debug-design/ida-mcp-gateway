@@ -58893,3 +58893,7 @@
 2026-12-27 14:54:51,395 | INFO | ROI_SCAN -> DONE moved to job-autogen-20261227-145039.DONE.20261227T145451Z.json
 2026-12-27 14:54:51,496 | INFO | Processed jobs this tick: 2
 2026-12-27 14:54:51,496 | INFO | === task_router tick end ===
+2026-12-27 19:15:47,527 | INFO | === task_router tick start ===
+2026-12-27 19:15:47,527 | INFO | OUTBOX=agent_outbox DONE=agent_outbox_done RESULTS=agent_results
+2026-12-27 19:15:47,527 | INFO | No jobs in outbox.
+2026-12-27 19:15:47,527 | INFO | === task_router tick end ===
